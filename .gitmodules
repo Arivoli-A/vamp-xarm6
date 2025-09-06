@@ -1,0 +1,9 @@
+[submodule "foam"]
+	path = foam
+	url = https://github.com/CoMMALab/foam.git
+[submodule "cricket"]
+	path = cricket
+	url = https://github.com/CoMMALab/cricket.git
+[submodule "vamp"]
+	path = vamp
+	url = https://github.com/KavrakiLab/vamp.git
